@@ -6,3 +6,4 @@ https://www.figma.com/file/CTxFH12b1vfQwJjDoPcvgq/Personize?node-id=56%3A104
 *  Design: Livestream function (updating)
 *  Tổng hợp requirement: 
 https://docs.google.com/spreadsheets/d/1qii-clHqkGtRvwn7IHrjZ8AS5YICSmUSWxycoEFaQxs/edit#gid=0
+* Q&A: https://docs.google.com/spreadsheets/d/1fhKrYwBn-k-ifjcGAQbLdIAuqAh666OtgMM63hrzx88/edit#gid=0
